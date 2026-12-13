@@ -78,23 +78,6 @@
 <br>
 
 
-<h2 align="center">⟡ achievements</h2>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=dekronite&theme=discord&no-frame=true&no-bg=true&column=4&margin-w=10" />
-</p>
-
-<br>
-
-
-
-<h2 align="center">⟡ contribution activity</h2>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=dekronite&bg_color=0d1117&color=a78bfa&line=8b5cf6&point=c4b5fd&area=true&area_color=312e81&hide_border=true" />
-</p>
-
-<br>
 
 
 
@@ -102,8 +85,6 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Linux-18181b?style=flat-square&logo=linux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Arch-18181b?style=flat-square&logo=archlinux&logoColor=1793D1" />
-  <img src="https://img.shields.io/badge/Void-18181b?style=flat-square&logo=voidlinux&logoColor=478061" />
   <img src="https://img.shields.io/badge/NixOS-18181b?style=flat-square&logo=nixos&logoColor=5277C3" />
 </p>
 
@@ -114,10 +95,6 @@
 </p>
 
 <br>
-
-
-
-<h2 align="center">⟡ find me</h2>
 
 
 
