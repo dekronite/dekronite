@@ -14,10 +14,6 @@
 
 <img src="./dialogue.svg" width="90%" alt="dialogue" />
 
-<!-- GIF SLOT 1: add your file, then uncomment
-<img src="./gif1.gif" width="70%" />
--->
-
 <img src="./divider.svg" width="100%" alt="" />
 
 </div>
@@ -46,10 +42,6 @@ i like linux
 
 <img src="./snake.svg" width="100%" alt="red snake eating my contribution graph" />
 
-<!-- GIF SLOT 2
-<img src="./gif2.gif" width="50%" />
--->
-
 <img src="./divider.svg" width="100%" alt="" />
 
 </div>
@@ -58,19 +50,15 @@ i like linux
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=dekronite&show_icons=true&hide_border=true&bg_color=140a1e&title_color=d9b96a&icon_color=c0344d&text_color=d8d0e6" alt="stats" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dekronite&layout=compact&hide_border=true&bg_color=140a1e&title_color=d9b96a&text_color=d8d0e6" alt="languages" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dekronite&theme=radical" alt="profile summary" />
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=dekronite&theme=radical" alt="stats" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=dekronite&theme=radical&utcOffset=0" alt="productive time" />
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dekronite&theme=radical" alt="languages by repo" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=dekronite&theme=radical" alt="languages by commit" />
 
 <img src="https://streak-stats.demolab.com?user=dekronite&hide_border=true&background=140A1E&ring=C0344D&fire=D9B96A&currStreakNum=D8D0E6&sideNums=D8D0E6&currStreakLabel=D9B96A&sideLabels=b79be0&dates=8a7aa8" alt="streak" />
-
-<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dekronite&theme=radical" alt="profile summary" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dekronite&theme=radical" alt="repos per language" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=dekronite&theme=radical" alt="commits per language" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=dekronite&theme=radical" alt="totals" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=dekronite&theme=radical&utcOffset=0" alt="productive time" />
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=dekronite&bg_color=140a1e&color=d8d0e6&line=c0344d&point=d9b96a&area=true&area_color=4b2a73&hide_border=true&custom_title=activity" alt="activity graph" />
 
 <br><br>
 

@@ -1,8 +1,8 @@
 import json, os, random, sys, urllib.request
 
 USER = "dekronite"
-LENGTH = 7          # snake length
-SPEED = 0.09        # seconds per step, lower is faster
+LENGTH = 7
+SPEED = 0.09
 SNAKE, HEAD = "#c0344d", "#ff4d63"
 LEVELS = ["#221530", "#4b2a73", "#7a4bb0", "#b08a3e", "#f0cf7a"]
 NAMES = ["NONE", "FIRST_QUARTILE", "SECOND_QUARTILE", "THIRD_QUARTILE", "FOURTH_QUARTILE"]
@@ -38,7 +38,7 @@ def route(cells):
             if pos in food:
                 food.remove(pos)
                 eaten[pos] = len(path) - 1
-    path += [(pos[0] + i, pos[1]) for i in range(1, 60)]   # slither off
+    path += [(pos[0] + i, pos[1]) for i in range(1, 60)]
     return path, eaten
 
 def draw(cells):
