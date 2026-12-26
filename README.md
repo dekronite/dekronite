@@ -22,9 +22,11 @@
 
 i mess with low level stuff and game dev
 
-mostly c and rust on linux and nixos
+mostly c and rust on linux(nixos mostly)
 
 i like linux
+
+[vivi<3](https://github.com/vividavincibruh)
 
 ## <img src="./geass.svg" width="24" /> stack
 
